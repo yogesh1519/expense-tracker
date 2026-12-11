@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Empty wallet">
+<rect x="30" y="40" width="130" height="80" rx="14" fill="#c7d2fe"/>
+<rect x="30" y="40" width="130" height="24" rx="12" fill="#a5b4fc"/>
+<rect x="120" y="76" width="50" height="30" rx="10" fill="#6366f1"/><circle cx="136" cy="91" r="5" fill="#fff"/>
+<g fill="#f59e0b"><path d="M40 20l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
+<g fill="#38bdf8"><circle cx="170" cy="30" r="5"/><circle cx="22" cy="95" r="4"/></g>
+</svg>

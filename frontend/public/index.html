@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Tracker</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1>Track every rupee</h1>
+      <p>See where your money goes, month by month.</p>
+    </div>
+    <img class="hero-img" src="images/hero.svg" alt="Wallet, coins and spending chart">
+  </div>
+</header>
+
+<main>
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="card filters">
+    <label>Month <input id="month" type="month"></label>
+    <label>Category <select id="fcategory"><option value="">All</option></select></label>
+    <label class="grow">Search <input id="search" type="search" placeholder="Title or note"></label>
+    <a id="export" class="btn secondary" href="/api/export.csv">Export CSV</a>
+  </section>
+
+  <section class="stats">
+    <div class="card stat"><span class="muted">Total</span><strong id="total">₹0.00</strong></div>
+    <div class="card stat"><span class="muted">Expenses</span><strong id="count">0</strong></div>
+    <div class="card stat"><span class="muted">Top category</span><strong id="top">-</strong></div>
+  </section>
+
+  <div class="two">
+    <section class="card"><h2>By category</h2><div id="bycat"></div></section>
+    <section class="card"><h2>Last 6 months</h2><div id="bymonth" class="months"></div></section>
+  </div>
+
+  <section class="card">
+    <h2 id="formTitle">Add expense</h2>
+    <form id="form">
+      <input id="title" placeholder="What did you spend on?" maxlength="100" required>
+      <div class="row">
+        <input id="amount" type="number" step="0.01" min="0.01" placeholder="Amount (₹)" required>
+        <select id="category" aria-label="Category"></select>
+        <input id="date" type="date" required>
+      </div>
+      <input id="note" placeholder="Note (optional)" maxlength="200">
+      <div class="row">
+        <button class="btn" id="save" type="submit">Add expense</button>
+        <button class="btn secondary" id="cancel" type="button" hidden>Cancel edit</button>
+      </div>
+      <p id="error" class="error" hidden></p>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Expenses</h2>
+    <ul id="list"></ul>
+    <div id="empty" class="empty" hidden><img src="images/empty.svg" alt=""><p class="muted">No expenses match. Add one above.</p></div>
+  </section>
+</main>
+<footer class="muted foot"> @2026 </footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #f1f5f9; color: #0f172a; }
+header { text-align: center; padding: 26px 16px 6px; }
+header h1 { margin: 0; }
+.muted { color: #64748b; font-size: 14px; }
+main { max-width: 760px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+.card { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 1px 6px rgba(0,0,0,.07); }
+.card h2 { margin: 0 0 12px; font-size: 17px; }
+.banner { background: #fef3c7; color: #92400e; padding: 12px; border-radius: 10px; font-size: 14px; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.filters label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #475569; }
+.filters .grow { flex: 1 1 160px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.stat { display: flex; flex-direction: column; gap: 4px; padding: 14px; }
+.stat strong { font-size: 20px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 640px) { .two { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr; } }
+form { display: flex; flex-direction: column; gap: 10px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.row > * { flex: 1 1 120px; }
+input, select { padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; font-family: inherit; background: #fff; }
+.btn { background: #2563eb; color: #fff; border: 0; border-radius: 8px; padding: 10px 14px; font-size: 14px; cursor: pointer; text-decoration: none; text-align: center; }
+.btn:hover { background: #1d4ed8; }
+.btn.secondary { background: #e2e8f0; color: #0f172a; }
+.error { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 8px; margin: 0; font-size: 14px; }
+.bar-row { display: grid; grid-template-columns: 80px 1fr 90px; gap: 8px; align-items: center; font-size: 13px; margin-bottom: 8px; }
+.bar { background: #e2e8f0; border-radius: 999px; height: 10px; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: #2563eb; }
+.amt { text-align: right; }
+.months { display: flex; align-items: flex-end; gap: 8px; height: 130px; }
+.mcol { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 4px; font-size: 11px; color: #64748b; }
+.mcol .col { width: 100%; background: #2563eb; border-radius: 4px 4px 0 0; min-height: 2px; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e2e8f0; }
+li .info { flex: 1; min-width: 0; }
+li .meta { color: #64748b; font-size: 13px; overflow-wrap: anywhere; }
+li .money { font-weight: 600; }
+.small { border: 0; border-radius: 6px; padding: 6px 10px; cursor: pointer; font-size: 13px; }
+.edit { background: #e0e7ff; color: #3730a3; }
+.del { background: #fee2e2; color: #b91c1c; }
+
+/* ---- Visual upgrade ---- */
+body { background: linear-gradient(135deg, #e0e7ff 0%, #ccfbf1 100%) fixed; }
+body::before { content: ""; position: fixed; inset: 0; background: url(images/bg.svg); z-index: -1; }
+.hero { background: linear-gradient(120deg, #1d4ed8, #7c3aed 60%, #0ea5e9); color: #fff; padding: 28px 16px 36px; border-radius: 0 0 28px 28px; box-shadow: 0 8px 24px rgba(79, 70, 229, .25); }
+.hero-inner { max-width: 760px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; text-align: left; }
+.hero h1 { margin: 0 0 6px; font-size: 32px; }
+.hero p { margin: 0; opacity: .9; }
+.hero-img { width: min(300px, 100%); height: auto; }
+.card { background: rgba(255, 255, 255, .94); }
+.ico { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 18px; flex: none; }
+.empty { text-align: center; padding: 8px 0; }
+.empty img { width: 150px; max-width: 60%; }
+.foot { text-align: center; padding: 20px; font-size: 13px; }
