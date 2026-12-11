@@ -2,7 +2,7 @@ const $ = (s) => document.querySelector(s);
 const money = (n) => new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR" }).format(n);
 const CAT = {
   Food: ["🍔", "#ffedd5"], Travel: ["✈️", "#e0f2fe"], Bills: ["🧾", "#ede9fe"],
-  Shopping: ["🛍️", "#fce7f3"], Health: ["💊", "#dcfce7"], Fuel: ["📦", "#e2e8f0"], Other: ["📦", "#e2e8f0"],
+  Shopping: ["🛍️", "#fce7f3"], Health: ["💊", "#dcfce7"], Other: ["📦", "#e2e8f0"],
 };
 const iconEl = (cat) => {
   const [emoji, bg] = CAT[cat] || CAT.Other;
