@@ -56,3 +56,6 @@ DATABASE_URL=postgres://user:pass@localhost:5432/dbname npm test
 2. In the repo: **Settings > Secrets and variables > Actions**, add secrets `SERVER_IP` and `SSH_KEY`
    (and, for Ubuntu, a *variable* `SSH_USER` = `ubuntu`).
 3. Push to `main`. Done.
+
+
+Preview link:-  https://yogesh1519.github.io/expense-tracker/
